@@ -8,14 +8,16 @@ import {
   View,
 } from "react-native";
 
-interface CustomInputProps extends TextInputProps {
-  label?: string;
-  error?: string;
-  leftIcon?: keyof typeof Ionicons.glyphMap;
-  isPassword?: boolean;
+// Propriedades do campo de formulário reutilizável
+export interface CustomInputProps extends TextInputProps {
+  label?: string; // Rótulo superior opcional
+  error?: string; // Mensagem de erro de validação exibida abaixo do campo
+  leftIcon?: keyof typeof Ionicons.glyphMap; // Ícone decorativo à esquerda
+  isPassword?: boolean; // Ativa alternância de visualização de palavra-passe
 }
 
-export const Input = ({
+// Campo de entrada de texto estilizado com suporte a ícones, erros e palavra-passe
+export const InputForm = ({
   label,
   error,
   leftIcon,
@@ -23,44 +25,43 @@ export const Input = ({
   secureTextEntry,
   ...rest
 }: CustomInputProps) => {
+  // Controla se os caracteres da palavra-passe estão visíveis
   const [isPasswordVisible, setIsPasswordVisible] = useState(false);
 
   return (
     <View className="mb-4 w-full">
-      {/* Rótulo do Input */}
+      {/* Rótulo do campo */}
       {label && (
         <Text className="text-sm font-semibold text-gray-700 mb-1.5 ml-1">
           {label}
         </Text>
       )}
 
-      {/* Caixa do Input */}
+      {/* Contentor do input com destaque de borda vermelha em caso de erro */}
       <View
-        className={`flex-row items-center bg-gray-100 border rounded-2xl px-4 py-3.5 shadow-xs ${
+        className={`flex-row items-center bg-gray-100 border rounded-2xl px-4 py-3 shadow-xs ${
           error
             ? "border-red-500 bg-red-50/30"
-            : "border-gray-300 focus:border-emerald-600"
+            : "border-gray-300 focus:border-blue-600"
         }`}
       >
-        {/* Ícone à Esquerda */}
         {leftIcon && (
           <Ionicons
             name={leftIcon}
             size={20}
             color="#6B7280"
-            className="mr-3"
+            style={{ marginRight: 10 }}
           />
         )}
 
-        {/* Campo de Texto */}
         <TextInput
           className="flex-1 text-base text-gray-900 p-1"
           placeholderTextColor="#9CA3AF"
-          secureTextEntry={isPassword && !isPasswordVisible}
+          secureTextEntry={isPassword ? !isPasswordVisible : secureTextEntry}
           {...rest}
         />
 
-        {/* Botão para alternar visibilidade de senha */}
+        {/* Botão de alternância de visibilidade para campos de palavra-passe */}
         {isPassword && (
           <TouchableOpacity
             onPress={() => setIsPasswordVisible(!isPasswordVisible)}
@@ -75,7 +76,7 @@ export const Input = ({
         )}
       </View>
 
-      {/* Mensagem de Erro */}
+      {/* Mensagem de erro abaixo do campo */}
       {error && (
         <Text className="text-xs font-medium text-red-500 mt-1 ml-1">
           {error}
@@ -84,3 +85,6 @@ export const Input = ({
     </View>
   );
 };
+
+export const Input = InputForm;
+export default InputForm;

@@ -23,7 +23,6 @@
       "output": "server",
       "favicon": "./assets/images/favicon.png"
     },
-
     "expo": {
       "web": {
         "bundler": "metro"
@@ -38,7 +37,10 @@
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 76
         }
-      ]
+      ],
+      "expo-font",
+      "expo-status-bar",
+      "expo-web-browser"
     ],
     "experiments": {
       "typedRoutes": true,

@@ -1,0 +1,141 @@
+import { Appointment, Patient } from "@/src/types";
+
+// Lista inicial simulada de pacientes pré-registados na clínica
+export const INITIAL_PATIENTS: Patient[] = [
+  {
+    id: "p1",
+    name: "Abel Samuel",
+    age: 29,
+    phone: "922 445 680",
+    address: "Maianga, Luanda",
+    bi: "005489210LA041",
+    bloodType: "O+",
+    notes: "Sem alergias conhecidas.",
+    createdAt: "2026-08-01",
+  },
+  {
+    id: "p2",
+    name: "Sapalo Fernando",
+    age: 25,
+    phone: "933 425 498",
+    address: "Talatona, Luanda",
+    bi: "006123984LA045",
+    bloodType: "A+",
+    notes: "Acompanhamento de rotina.",
+    createdAt: "2026-08-03",
+  },
+  {
+    id: "p3",
+    name: "Lucas Maria Pedro",
+    age: 22,
+    phone: "944 425 555",
+    address: "Luena, Moxico",
+    bi: "007894512MO049",
+    bloodType: "B+",
+    notes: "Histórico de rinite alérgica.",
+    createdAt: "2026-08-05",
+  },
+  {
+    id: "p4",
+    name: "Mariana Sapalo",
+    age: 22,
+    phone: "978 425 960",
+    address: "Camanongue, Moxico",
+    bi: "008451290MO042",
+    bloodType: "O-",
+    notes: "Gestante - pré-natal.",
+    createdAt: "2026-08-08",
+  },
+  {
+    id: "p5",
+    name: "Julio Miguel",
+    age: 20,
+    phone: "976 425 895",
+    address: "Luau, Moxico Leste",
+    bi: "009123456ME048",
+    bloodType: "AB+",
+    notes: "Consulta oftalmológica periódica.",
+    createdAt: "2026-08-10",
+  },
+];
+
+// Lista inicial simulada de consultas agendadas, realizadas e canceladas
+export const INITIAL_APPOINTMENTS: Appointment[] = [
+  {
+    id: "a1",
+    patientId: "p1",
+    patientName: "Abel Samuel",
+    doctor: "Dr. Laurindo Samuel",
+    specialty: "Medicina Geral",
+    date: "2026-11-23",
+    time: "10:30",
+    status: "agendada",
+    notes: "Check-up anual e avaliação de exames laboratoriais.",
+  },
+  {
+    id: "a2",
+    patientId: "p4",
+    patientName: "Mariana Sapalo",
+    doctor: "Dra. Cristina Costa",
+    specialty: "Cardiologia",
+    date: "2026-11-23",
+    time: "14:00",
+    status: "agendada",
+    notes: "Eletrocardiograma e avaliação cardiovascular.",
+  },
+  {
+    id: "a3",
+    patientId: "p2",
+    patientName: "Sapalo Fernando",
+    doctor: "Dra. Edeltrudes Fernando",
+    specialty: "Medicina Geral",
+    date: "2026-11-24",
+    time: "09:00",
+    status: "agendada",
+    notes: "Queixa de dores lombares.",
+  },
+  {
+    id: "a4",
+    patientId: "p3",
+    patientName: "Lucas Maria Pedro",
+    doctor: "Dr. Laurindo Samuel",
+    specialty: "Otorrinolaringologia",
+    date: "2026-11-20",
+    time: "11:15",
+    status: "realizada",
+    notes: "Receitado tratamento antialérgico por 15 dias.",
+  },
+  {
+    id: "a5",
+    patientId: "p5",
+    patientName: "Julio Miguel",
+    doctor: "Dra. Cristina Costa",
+    specialty: "Oftalmologia",
+    date: "2026-11-18",
+    time: "15:30",
+    status: "cancelada",
+    notes: "Paciente solicitou remarcar por motivos profissionais.",
+  },
+];
+
+// Especialidades médicas disponíveis para seleção rápida
+export const SPECIALTIES = [
+  "Medicina Geral",
+  "Cardiologia",
+  "Pediatria",
+  "Ginecologia",
+  "Oftalmologia",
+  "Ortopedia",
+  "Dermatologia",
+  "Otorrinolaringologia",
+];
+
+// Corpo clínico predefinido com as respetivas especialidades associadas
+export const DOCTORS = [
+  { name: "Dr. Laurindo Samuel", specialty: "Medicina Geral" },
+  { name: "Dra. Cristina Costa", specialty: "Cardiologia" },
+  { name: "Dra. Edeltrudes Fernando", specialty: "Anestesiologia" },
+  { name: "Dra. Exalgina Santos", specialty: "Medicina Geral" },
+  { name: "Dr. Mateus Tavares", specialty: "Ortopedia" },
+  { name: "Dra. Beatriz Neto", specialty: "Pediatria" },
+];

@@ -1,6 +1,7 @@
 import { Ionicons } from "@expo/vector-icons";
 import { Tabs } from "expo-router";
 
+// Navegador por separadores inferiores (Início, Pacientes, Consultas, Perfil)
 const TabsLayout = () => {
   return (
     <Tabs
@@ -9,6 +10,7 @@ const TabsLayout = () => {
         tabBarInactiveTintColor: "#71717a",
       }}
     >
+      {/* Aba 1: Painel inicial de resumo */}
       <Tabs.Screen
         name="index"
         options={{
@@ -23,6 +25,7 @@ const TabsLayout = () => {
           ),
         }}
       />
+      {/* Aba 2: Gestão e pesquisa de pacientes */}
       <Tabs.Screen
         name="patient"
         options={{
@@ -36,8 +39,9 @@ const TabsLayout = () => {
           ),
         }}
       />
+      {/* Aba 3: Gestão e filtros de consultas */}
       <Tabs.Screen
-        name="consult"
+        name="appointments"
         options={{
           title: "Consultas",
           tabBarIcon: ({ color, size, focused }) => (
@@ -50,6 +54,7 @@ const TabsLayout = () => {
         }}
       />
 
+      {/* Aba 4: Perfil e definições do recepcionista */}
       <Tabs.Screen
         name="profile"
         options={{
