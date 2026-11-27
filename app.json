@@ -7,6 +7,12 @@
     "icon": "./assets/images/icon.png",
     "scheme": "mediagenda",
     "userInterfaceStyle": "automatic",
+    "androidStatusBar": {
+      "barStyle": "dark-content",
+      "backgroundColor": "#F9FAFB",
+      "translucent": true,
+      "hidden": false
+    },
     "ios": {
       "icon": "./assets/expo.icon"
     },
@@ -35,7 +41,8 @@
         }
       ],
       "expo-font",
-      "expo-status-bar",
+      ["expo-status-bar", 
+      { "style": "dark", "hidden": false }],
       "expo-web-browser"
     ],
     "experiments": {

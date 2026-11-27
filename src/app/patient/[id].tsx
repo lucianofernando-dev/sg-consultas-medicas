@@ -11,7 +11,7 @@ import { useState } from "react";
 import { ScrollView, Text, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 
-// Tela de ficha detalhada do paciente: exibe dados pessoais, notas clínicas e histórico de consultas
+// Tela de ficha detalhada do paciente
 export default function PatientDetailsScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const {
