@@ -76,7 +76,7 @@ export const INITIAL_APPOINTMENTS: Appointment[] = [
     id: "a1",
     patientId: "p1",
     patientName: "Abel Samuel",
-    doctor: "Dra. Lúcia Chinguanza",
+    doctor: "Dra. Lúcia Chinguaza",
     specialty: "Medicina Geral",
     date: "2026-11-23",
     time: "10:30",
@@ -109,7 +109,7 @@ export const INITIAL_APPOINTMENTS: Appointment[] = [
     id: "a4",
     patientId: "p3",
     patientName: "Lucas Maria Pedro",
-    doctor: "Dra. Lúcia Chinguanza",
+    doctor: "Dra. Lúcia Chinguaza",
     specialty: "Otorrinolaringologia",
     date: "2026-11-20",
     time: "11:15",
@@ -155,7 +155,7 @@ export const SPECIALTIES = [
 
 // Corpo clínico predefinido com as respetivas especialidades associadas
 export const DOCTORS = [
-  { name: "Dra. Lúcia Chinguanza", specialty: "Medicina Geral" },
+  { name: "Dra. Lúcia Chinguaza", specialty: "Medicina Geral" },
   { name: "Dra. Cristina Costa", specialty: "Cardiologia" },
   { name: "Dra. Edeltrudes Fernando", specialty: "Anestesiologia" },
   { name: "Dr. Exalgino Santos", specialty: "Fisioterapia" },
