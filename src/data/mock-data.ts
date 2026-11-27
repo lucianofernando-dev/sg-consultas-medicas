@@ -37,7 +37,7 @@ export const INITIAL_PATIENTS: Patient[] = [
   },
   {
     id: "p4",
-    name: "Mariana Sapalo",
+    name: "Luana Mariana Sapalo",
     age: 22,
     phone: "978 425 960",
     address: "Camanongue, Moxico",
@@ -57,6 +57,17 @@ export const INITIAL_PATIENTS: Patient[] = [
     notes: "Consulta oftalmológica periódica.",
     createdAt: "2026-08-10",
   },
+   {
+    id: "p6",
+    name: "João Pedro",
+    age: 21,
+    phone: "978 425 855",
+    address: "Luau, Moxico Leste",
+    bi: "009123956ME049",
+    bloodType: "AB+",
+    notes: "Consulta oftalmológica periódica.",
+    createdAt: "2026-08-10",
+  },
 ];
 
 // Lista inicial simulada de consultas agendadas, realizadas e canceladas
@@ -65,7 +76,7 @@ export const INITIAL_APPOINTMENTS: Appointment[] = [
     id: "a1",
     patientId: "p1",
     patientName: "Abel Samuel",
-    doctor: "Dr. Laurindo Samuel",
+    doctor: "Dra. Lúcia Chinguanza",
     specialty: "Medicina Geral",
     date: "2026-11-23",
     time: "10:30",
@@ -75,7 +86,7 @@ export const INITIAL_APPOINTMENTS: Appointment[] = [
   {
     id: "a2",
     patientId: "p4",
-    patientName: "Mariana Sapalo",
+    patientName: "Luana Mariana Sapalo",
     doctor: "Dra. Cristina Costa",
     specialty: "Cardiologia",
     date: "2026-11-23",
@@ -98,7 +109,7 @@ export const INITIAL_APPOINTMENTS: Appointment[] = [
     id: "a4",
     patientId: "p3",
     patientName: "Lucas Maria Pedro",
-    doctor: "Dr. Laurindo Samuel",
+    doctor: "Dra. Lúcia Chinguanza",
     specialty: "Otorrinolaringologia",
     date: "2026-11-20",
     time: "11:15",
@@ -116,6 +127,18 @@ export const INITIAL_APPOINTMENTS: Appointment[] = [
     status: "cancelada",
     notes: "Paciente solicitou remarcar por motivos profissionais.",
   },
+  {
+    id: "a6",
+    patientId: "p6",
+    patientName: "João Pedro",
+    doctor: "Dr. Exalgino Santos",
+    specialty: "Fisioterapia",
+    date: "2026-11-18",
+    time: "15:30",
+    status: "realizada",
+    notes: "Sessão de fisioterapia para reabilitação pós-cirúrgica.",
+  },
+  
 ];
 
 // Especialidades médicas disponíveis para seleção rápida
@@ -132,10 +155,10 @@ export const SPECIALTIES = [
 
 // Corpo clínico predefinido com as respetivas especialidades associadas
 export const DOCTORS = [
-  { name: "Dr. Laurindo Samuel", specialty: "Medicina Geral" },
+  { name: "Dra. Lúcia Chinguanza", specialty: "Medicina Geral" },
   { name: "Dra. Cristina Costa", specialty: "Cardiologia" },
   { name: "Dra. Edeltrudes Fernando", specialty: "Anestesiologia" },
-  { name: "Dra. Exalgina Santos", specialty: "Medicina Geral" },
+  { name: "Dr. Exalgino Santos", specialty: "Fisioterapia" },
   { name: "Dr. Mateus Tavares", specialty: "Ortopedia" },
   { name: "Dra. Beatriz Neto", specialty: "Pediatria" },
 ];
