@@ -65,7 +65,7 @@ export const INITIAL_PATIENTS: Patient[] = [
     address: "Luau, Moxico Leste",
     bi: "009123956ME049",
     bloodType: "AB+",
-    notes: "Consulta oftalmológica periódica.",
+    notes: "Sessão de fisioterapia periódica.",
     createdAt: "2026-08-10",
   },
 ];
@@ -76,7 +76,7 @@ export const INITIAL_APPOINTMENTS: Appointment[] = [
     id: "a1",
     patientId: "p1",
     patientName: "Abel Samuel",
-    doctor: "Dra. Lúcia Chinguaza",
+    doctor: "Dra. Lúcia Joaquina",
     specialty: "Medicina Geral",
     date: "2026-11-23",
     time: "10:30",
@@ -108,7 +108,7 @@ export const INITIAL_APPOINTMENTS: Appointment[] = [
   {
     id: "a4",
     patientId: "p3",
-    patientName: "Lucas Maria Pedro",
+    patientName: "Lucas Maria",
     doctor: "Dr. Mateus Tavares",
     specialty: "Ortopedia",
     date: "2026-11-20",
@@ -155,7 +155,7 @@ export const SPECIALTIES = [
 
 // Corpo clínico predefinido com as respetivas especialidades associadas
 export const DOCTORS = [
-  { name: "Dra. Lúcia Chinguaza", specialty: "Medicina Geral" },
+  { name: "Dra. Lúcia Joaquina", specialty: "Medicina Geral" },
   { name: "Dra. Cristina Costa", specialty: "Cardiologia" },
   { name: "Dra. Edeltrudes Fernando", specialty: "Anestesiologia" },
   { name: "Dr. Exalgino Santos", specialty: "Fisioterapia" },
